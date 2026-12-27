@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>Gem Sneaker 3D</title><meta name="description" content="Đi dạo trong Gem Sneaker, cầm giày lên xem và đi thử ngay trên trình duyệt.">
+<style>
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}html,body{height:100%;overflow:hidden;background:#15171a;color:#fff;font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;touch-action:none;overscroll-behavior:none;user-select:none;-webkit-user-select:none}[hidden]{display:none!important}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#cho{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;padding:24px;text-align:center;background:#15171ae6;transition:opacity .6s}#cho.het{opacity:0;pointer-events:none;visibility:hidden;transition:opacity .6s,visibility .6s}
+#cho h1{font-weight:800;font-size:clamp(34px,7vw,64px);letter-spacing:-.01em;line-height:1.05}#cho p{max-width:32em;color:#cfd4d9}#thanh{width:min(320px,70vw);height:3px;background:#34383d;border-radius:2px}#thanh i{display:block;height:100%;width:0;background:#e5232e;border-radius:2px}
+button{font:inherit;font-weight:600;color:#fff;background:#1b1e22d9;border:0;border-radius:8px;padding:10px 18px;min-height:46px;cursor:pointer}button:hover{background:#363b42}button:focus-visible{outline:3px solid #fff;outline-offset:2px}.chinh{background:#d81f2a}.chinh:hover{background:#ef3a45}#vao{font-size:18px;padding:14px 34px}
+.chu{position:fixed;left:0;right:0;text-align:center;text-shadow:0 1px 4px #000d,0 0 16px #000a;pointer-events:none;padding:0 16px;transition:opacity .35s}#bao{top:calc(76px + env(safe-area-inset-top));font-size:clamp(17px,2.4vw,23px);font-weight:600}#ten{bottom:calc(112px + env(safe-area-inset-bottom));font-size:clamp(18px,2.6vw,26px);font-weight:700}#huong{bottom:calc(84px + env(safe-area-inset-bottom));font-size:14px}
+#nut{position:fixed;right:max(12px,env(safe-area-inset-right));top:max(12px,env(safe-area-inset-top));display:flex;gap:8px}#nut button{font-size:14px;padding:8px 14px;min-height:44px}
+.day{position:fixed;left:0;right:0;bottom:max(22px,env(safe-area-inset-bottom));display:flex;justify-content:center;gap:10px;padding:0 12px;pointer-events:none}.day button{pointer-events:auto}
+#can{position:fixed;left:26px;bottom:calc(120px + env(safe-area-inset-bottom));width:116px;height:116px;border-radius:50%;border:2px solid #fff6;background:#0002;display:none;pointer-events:none}#can i{position:absolute;left:50%;top:50%;width:48px;height:48px;margin:-24px;border-radius:50%;background:#ffffffa8}.cam #can{display:block;opacity:.7}.cam #can.dung{opacity:1}
+@media (max-width:520px){#nut{left:12px}#nut button{flex:1;padding:8px 4px}.day{gap:7px}.day button{flex:1;padding:8px 6px;font-size:14px;line-height:1.2}}
+</style></head><body><canvas id="c"></canvas>
+<div class="chu" id="bao"></div><div class="chu" id="ten"></div><div class="chu" id="huong"></div><div id="can"><i></i></div>
+<div id="nut" hidden><button id="b1">Ngoài ngõ</button><button id="b2">Trong shop</button><button id="b3">Trước gương</button></div>
+<div class="day" id="cam" hidden><button id="tra">Đặt lại kệ</button><button id="thu" class="chinh">Đi thử</button></div>
+<div class="day" id="mang" hidden><button id="ngam">Ngắm chân</button><button id="guong">Soi gương</button><button id="ngoi">Ngồi xuống</button><button id="coi">Cởi giày</button></div>
+<div id="cho"><h1>Gem Sneaker</h1><p id="tin">Đang mở cửa hàng</p><div id="thanh"><i></i></div><button id="vao" class="chinh" hidden>Vào shop</button></div>
+<script src="app.js"></script></body></html>
